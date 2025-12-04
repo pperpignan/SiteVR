@@ -1,0 +1,65 @@
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.0.4/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene>
+      
+      <a-sphere
+        position="2.79561 -3.32382 -6.08513"
+        radius="1.25"
+        color="#EF2D5E"
+        material="color: #0011ff"
+        geometry=""
+                animation__yoyo="property: position; dir: alternate; dur: 1000;
+                                 easing: easeInSine; loop: true; to: 2 0 2; delay: 2000"
+                animation__color="property: material.color; dir: alternate; dur: 1000;
+                                easing: easeInSine; loop: true; to: #3FF;delay: 2000"
+      ></a-sphere><!--  Sphère bleu-->
+      
+      
+    <a-entity  rotation = "0 0 0"  animation = "property: rotation; to: 0 360 0; loop: true; dur: 10000; delay: 2000">
+  <a-sphere
+        position="-3.44781 7.72445 -6.04857"
+        radius="1.25"
+        color="#EF2D5E"
+        material="color: #ffc800"
+            geometry=""></a-sphere></a-entity><!--Sphère Jaune Ok-->
+      
+       <a-entity  rotation = "0 0 0"  animation = "property: rotation; to: 360 0 0; loop: true; dur: 10000; delay: 2000">
+      <a-sphere
+        position="2.33402 4.92203 -6.60465" 
+        radius="1.25"
+        color="#EF2D5E"
+        material="color: #008a29"
+        geometry=""></a-sphere></a-entity><!--Sphère verte-->
+      
+
+     <a-sphere position="-3.52148 -0.468 -7.17938" radius="1.25" color="#EF2D5E" material="color: #cb0101" geometry=""
+               animation__scale="property: scale; dir: alternate; dur: 200;
+                           easing: easeInSine; loop: true; to: 1.2 1 1.2; delay: 5000"
+               animation__color="property: material.color; dir: alternate; dur: 1000;
+                                easing: easeInSine; loop: true; to: #700; delay: 2000"></a-sphere><!-- Sphère rouge-->
+      
+      <a-sky color="#ECECEC" material="" geometry="" 
+             ></a-sky>
+      
+      <a-box position="-3.91263 4.00293 -5.40036" rotation="-34.40668855540107 37.15574005643876 40.10876453254302" color="#4CC3D9" material="color: #af9464; displacementBias: 0.52" geometry="" scale="0.21 9.03 0.21"></a-box>
+      <!--Box -->
+      
+      <a-entity>
+      <a-box
+        position="3.34432 2.99056 -5.48578"
+        rotation="-40.41415103734774 -40.38034652743503 144.50224776317415"
+        color="#4CC3D9"
+        material="color: #af9464; displacementBias: 0.52"
+        geometry=""
+        scale="0.21 9.03 0.21"></a-box>
+        
+      <a-box position="-3.41076 -2.85973 -6.1182" rotation="-43.78199695712673 23.41449325581622 66.53529691736198" color="#4CC3D9" material="color: #af9464; displacementBias: 0.52" geometry="" scale="0.21 9.03 0.21"></a-box>
+      <!--Box dernier -->
+      <a-entity id="rig" position="-0 2 5"><a-entity id="camera" camera look-controls></a-entity></a-entity>
+        
+    </a-scene>
+  </body>
+</html>

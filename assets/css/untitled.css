@@ -1,0 +1,147 @@
+#mainNav .navbar-nav .nav-item .nav-link.active, #mainNav .navbar-nav .nav-item .nav-link:hover {
+  color: #fb4a4a;
+}
+
+.btn-primary{
+  color: #ffffff;
+  background-color: #000000;
+  border-color: #000000;
+}
+
+#mainNav .navbar-nav .nav-item .nav-link {
+  font-size: 100%;
+  font-weight: 400;
+  padding: .75em 0;
+  letter-spacing: 1px;
+  color: #000000;
+  font-family: Cera Pro,Montserrat,Helvetica Neue,Helvetica,Arial,sans-serif;
+}
+
+.bg-dark {
+  background-color: #ffffff!important;
+}
+
+.vrcontent {
+ position: left-side;
+}
+
+
+.btn-primary:active, .btn-primary:focus, .btn-primary:hover {
+  background-color: #ffffff!important;
+  border-color: #ffffff!important;
+  color: #000000;
+}
+
+#portfolio .portfolio-item .portfolio-link .portfolio-hover {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  transition: all .5s ease;
+  opacity: 0;
+  background: rgba(251,77,77,0.82);
+}
+
+ul.social-buttons li a:active, ul.social-buttons li a:focus, ul.social-buttons li a:hover {
+  background-color: #ff6161;
+}
+
+@media (min-width:768px) {
+  header.masthead .intro-text .intro-lead-in {
+    font-size: 40px;
+    font-style: normal;
+    line-height: 40px;
+    margin-bottom: 25px;
+    font-family: Cera Pro,Droid Serif,Helvetica Neue,Helvetica,Arial,sans-serif;
+  }
+}
+
+@media (min-width:768px) {
+  header.masthead .intro-text .intro-heading {
+    font-size: 155px;
+    font-weight: 700;
+    line-height: 75px;
+    margin-bottom: 50px;
+    font-family: Cera Pro,Montserrat,Helvetica Neue,Helvetica,Arial,sans-serif;
+  }
+}
+
+body {
+  overflow-x: hidden;
+  font-family: Cera Pro,Roboto Slab,Helvetica Neue,Helvetica,Arial,sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: Cera Pro,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #212529;
+  text-align: left;
+  background-color: #fff;
+}
+
+html {
+  font-family: Cera Pro,sans-serif;
+  line-height: 1.15;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: rgba(0,0,0,0);
+}
+
+body {
+  overflow-x: hidden;
+  font-family: Cera Pro,Roboto Slab,Helvetica Neue,Helvetica,Arial,sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  font-family: Cera Pro, Montserrat,Helvetica Neue,Helvetica,Arial,sans-serif;
+}
+
+a:hover {
+  color: #fb4d4d;
+}
+
+a {
+  color: #000000;
+}
+
+section h3.section-subheading {
+  font-size: 18px;
+  font-weight: 400;
+  font-style: italic;
+  margin-bottom: 75px;
+  text-transform: none;
+  font-family: Cera Pro,Droid Serif,Helvetica Neue,Helvetica,Arial,sans-serif;
+}
+
+section h2.section-heading {
+  font-size: 40px;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-family: Cera Pro,Droid Serif,Helvetica Neue,Helvetica,Arial,sans-serif;
+}
+
+#portfolio .portfolio-item .portfolio-caption p {
+  font-size: 16px;
+  font-style: italic;
+  margin: 0;
+  font-family: Cera Pro,Droid Serif,Helvetica Neue,Helvetica,Arial,sans-serif;
+  text-align: center;
+}
+
+p {
+  text-align: justify;
+  font-family: Cera Pro,Montserrat, sans-serif;
+}
+
+.h2, h2 {
+  font-size: 40px;
+  font-family:  Cera Pro, Droid Serif,Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+
+.btn {
+  font-family: Cera Pro,Montserrat,Helvetica Neue,Helvetica,Arial,sans-serif;
+  font-weight: 700;
+}
+
